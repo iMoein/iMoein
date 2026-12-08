@@ -34,19 +34,19 @@
 <text x="56" y="238" fill="#f8fafc" font-size="11.5" font-weight="700" text-anchor="start" xml:space="preserve">JSON</text>
 <rect x="188" y="238" width="235" height="13" rx="6.5" fill="#08111f"/>
 <rect x="188" y="238" width="56.3" height="13" rx="6.5" fill="#67e8f9"/>
-<text x="470" y="237" fill="#67e8f9" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">23.96%</text>
+<text x="470" y="237" fill="#67e8f9" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">23.95%</text>
 <text x="578" y="237" fill="#bfdbfe" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">392,819</text>
 <text x="693" y="237" fill="#94a3b8" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">4,689</text>
 <text x="56" y="266" fill="#f8fafc" font-size="11.5" font-weight="700" text-anchor="start" xml:space="preserve">TypeScript</text>
 <rect x="188" y="266" width="235" height="13" rx="6.5" fill="#08111f"/>
 <rect x="188" y="266" width="48.4" height="13" rx="6.5" fill="#86efac"/>
-<text x="470" y="265" fill="#86efac" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">20.61%</text>
+<text x="470" y="265" fill="#86efac" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">20.60%</text>
 <text x="578" y="265" fill="#bfdbfe" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">337,895</text>
 <text x="693" y="265" fill="#94a3b8" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">1,712</text>
 <text x="56" y="294" fill="#f8fafc" font-size="11.5" font-weight="700" text-anchor="start" xml:space="preserve">HTML</text>
 <rect x="188" y="294" width="235" height="13" rx="6.5" fill="#08111f"/>
 <rect x="188" y="294" width="34.0" height="13" rx="6.5" fill="#bfdbfe"/>
-<text x="470" y="293" fill="#bfdbfe" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">14.47%</text>
+<text x="470" y="293" fill="#bfdbfe" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">14.46%</text>
 <text x="578" y="293" fill="#bfdbfe" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">237,185</text>
 <text x="693" y="293" fill="#94a3b8" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">2,131</text>
 <text x="56" y="322" fill="#f8fafc" font-size="11.5" font-weight="700" text-anchor="start" xml:space="preserve">Python</text>
@@ -67,18 +67,18 @@
 <text x="470" y="377" fill="#fdba74" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">8.06%</text>
 <text x="578" y="377" fill="#bfdbfe" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">132,116</text>
 <text x="693" y="377" fill="#94a3b8" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">757</text>
-<text x="56" y="406" fill="#f8fafc" font-size="11.5" font-weight="700" text-anchor="start" xml:space="preserve">Rust</text>
+<text x="56" y="406" fill="#f8fafc" font-size="11.5" font-weight="700" text-anchor="start" xml:space="preserve">Swift</text>
 <rect x="188" y="406" width="235" height="13" rx="6.5" fill="#08111f"/>
 <rect x="188" y="406" width="5.5" height="13" rx="6.5" fill="#f9a8d4"/>
-<text x="470" y="405" fill="#f9a8d4" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">2.34%</text>
-<text x="578" y="405" fill="#bfdbfe" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">38,341</text>
-<text x="693" y="405" fill="#94a3b8" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">13</text>
-<text x="56" y="434" fill="#f8fafc" font-size="11.5" font-weight="700" text-anchor="start" xml:space="preserve">Swift</text>
+<text x="470" y="405" fill="#f9a8d4" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">2.36%</text>
+<text x="578" y="405" fill="#bfdbfe" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">38,622</text>
+<text x="693" y="405" fill="#94a3b8" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">103</text>
+<text x="56" y="434" fill="#f8fafc" font-size="11.5" font-weight="700" text-anchor="start" xml:space="preserve">Rust</text>
 <rect x="188" y="434" width="235" height="13" rx="6.5" fill="#08111f"/>
 <rect x="188" y="434" width="5.5" height="13" rx="6.5" fill="#a7f3d0"/>
 <text x="470" y="433" fill="#a7f3d0" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">2.34%</text>
-<text x="578" y="433" fill="#bfdbfe" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">38,316</text>
-<text x="693" y="433" fill="#94a3b8" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">103</text>
+<text x="578" y="433" fill="#bfdbfe" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">38,341</text>
+<text x="693" y="433" fill="#94a3b8" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">13</text>
 <text x="56" y="462" fill="#f8fafc" font-size="11.5" font-weight="700" text-anchor="start" xml:space="preserve">Kotlin</text>
 <rect x="188" y="462" width="235" height="13" rx="6.5" fill="#08111f"/>
 <rect x="188" y="462" width="4.0" height="13" rx="6.5" fill="#93c5fd"/>
@@ -196,17 +196,17 @@
 <text x="56" y="991" fill="#94a3b8" font-size="9.5" font-weight="700" text-anchor="start" xml:space="preserve">code composition</text>
 <rect x="56.0" y="1008" width="156.7" height="14" fill="#67e8f9"/>
 <rect x="212.7" y="1008" width="134.8" height="14" fill="#86efac"/>
-<rect x="347.5" y="1008" width="94.6" height="14" fill="#bfdbfe"/>
-<rect x="442.1" y="1008" width="81.9" height="14" fill="#c4b5fd"/>
-<rect x="524.0" y="1008" width="63.4" height="14" fill="#fde68a"/>
-<rect x="587.4" y="1008" width="52.7" height="14" fill="#fdba74"/>
-<rect x="640.1" y="1008" width="15.3" height="14" fill="#f9a8d4"/>
+<rect x="347.4" y="1008" width="94.6" height="14" fill="#bfdbfe"/>
+<rect x="442.0" y="1008" width="81.9" height="14" fill="#c4b5fd"/>
+<rect x="523.9" y="1008" width="63.4" height="14" fill="#fde68a"/>
+<rect x="587.3" y="1008" width="52.7" height="14" fill="#fdba74"/>
+<rect x="640.0" y="1008" width="15.4" height="14" fill="#f9a8d4"/>
 <rect x="655.4" y="1008" width="15.3" height="14" fill="#a7f3d0"/>
 <rect x="670.7" y="1008" width="11.2" height="14" fill="#93c5fd"/>
 <rect x="681.8" y="1008" width="10.9" height="14" fill="#d8b4fe"/>
 <rect x="692.7" y="1008" width="5.6" height="14" fill="#67e8f9"/>
 <rect x="698.4" y="1008" width="3.7" height="14" fill="#86efac"/>
-<rect x="702.0" y="1008" width="2.5" height="14" fill="#bfdbfe"/>
+<rect x="702.1" y="1008" width="2.5" height="14" fill="#bfdbfe"/>
 <rect x="704.6" y="1008" width="1.4" height="14" fill="#c4b5fd"/>
 <rect x="706.0" y="1008" width="1.1" height="14" fill="#fde68a"/>
 <rect x="707.1" y="1008" width="1.0" height="14" fill="#fdba74"/>
@@ -269,13 +269,13 @@
 <text x="1054" y="628" fill="#67e8f9" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">3 repos</text>
 <text x="1054" y="643" fill="#94a3b8" font-size="9" font-weight="700" text-anchor="end" xml:space="preserve">6.2%</text>
 <rect x="766" y="670" width="300" height="42" rx="7" fill="#08111f" stroke="#233044" stroke-width="1"/>
-<text x="778" y="678" fill="#f8fafc" font-size="11" font-weight="700" text-anchor="start" xml:space="preserve">Fastify</text>
-<text x="778" y="693" fill="#475569" font-size="8.5" font-weight="700" text-anchor="start" xml:space="preserve">BACKEND</text>
+<text x="778" y="678" fill="#f8fafc" font-size="11" font-weight="700" text-anchor="start" xml:space="preserve">Socket.IO</text>
+<text x="778" y="693" fill="#475569" font-size="8.5" font-weight="700" text-anchor="start" xml:space="preserve">REALTIME</text>
 <text x="1054" y="678" fill="#86efac" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">3 repos</text>
 <text x="1054" y="693" fill="#94a3b8" font-size="9" font-weight="700" text-anchor="end" xml:space="preserve">6.2%</text>
 <rect x="766" y="720" width="300" height="42" rx="7" fill="#08111f" stroke="#233044" stroke-width="1"/>
-<text x="778" y="728" fill="#f8fafc" font-size="11" font-weight="700" text-anchor="start" xml:space="preserve">Socket.IO</text>
-<text x="778" y="743" fill="#475569" font-size="8.5" font-weight="700" text-anchor="start" xml:space="preserve">REALTIME</text>
+<text x="778" y="728" fill="#f8fafc" font-size="11" font-weight="700" text-anchor="start" xml:space="preserve">Fastify</text>
+<text x="778" y="743" fill="#475569" font-size="8.5" font-weight="700" text-anchor="start" xml:space="preserve">BACKEND</text>
 <text x="1054" y="728" fill="#bfdbfe" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">3 repos</text>
 <text x="1054" y="743" fill="#94a3b8" font-size="9" font-weight="700" text-anchor="end" xml:space="preserve">6.2%</text>
 <rect x="766" y="770" width="300" height="42" rx="7" fill="#08111f" stroke="#233044" stroke-width="1"/>
