@@ -15,7 +15,7 @@
 <text x="52" y="113" fill="#86efac" font-size="19" font-weight="700" text-anchor="start" xml:space="preserve">1.67M</text>
 <rect x="248" y="78" width="184" height="70" rx="9" fill="#111c2f" stroke="#233044" stroke-width="1"/>
 <text x="262" y="92" fill="#94a3b8" font-size="10.5" font-weight="700" text-anchor="start" xml:space="preserve">CODE FILES</text>
-<text x="262" y="113" fill="#bfdbfe" font-size="19" font-weight="700" text-anchor="start" xml:space="preserve">12,262</text>
+<text x="262" y="113" fill="#bfdbfe" font-size="19" font-weight="700" text-anchor="start" xml:space="preserve">12,264</text>
 <rect x="458" y="78" width="184" height="70" rx="9" fill="#111c2f" stroke="#233044" stroke-width="1"/>
 <text x="472" y="92" fill="#94a3b8" font-size="10.5" font-weight="700" text-anchor="start" xml:space="preserve">LANGUAGES</text>
 <text x="472" y="113" fill="#67e8f9" font-size="19" font-weight="700" text-anchor="start" xml:space="preserve">27</text>
@@ -41,7 +41,7 @@
 <rect x="188" y="266" width="235" height="13" rx="6.5" fill="#08111f"/>
 <rect x="188" y="266" width="50.0" height="13" rx="6.5" fill="#86efac"/>
 <text x="470" y="265" fill="#86efac" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">21.29%</text>
-<text x="578" y="265" fill="#bfdbfe" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">356,312</text>
+<text x="578" y="265" fill="#bfdbfe" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">356,313</text>
 <text x="693" y="265" fill="#94a3b8" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">1,775</text>
 <text x="56" y="294" fill="#f8fafc" font-size="11.5" font-weight="700" text-anchor="start" xml:space="preserve">HTML</text>
 <rect x="188" y="294" width="235" height="13" rx="6.5" fill="#08111f"/>
@@ -65,8 +65,8 @@
 <rect x="188" y="378" width="235" height="13" rx="6.5" fill="#08111f"/>
 <rect x="188" y="378" width="19.0" height="13" rx="6.5" fill="#fdba74"/>
 <text x="470" y="377" fill="#fdba74" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">8.07%</text>
-<text x="578" y="377" fill="#bfdbfe" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">135,008</text>
-<text x="693" y="377" fill="#94a3b8" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">876</text>
+<text x="578" y="377" fill="#bfdbfe" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">135,026</text>
+<text x="693" y="377" fill="#94a3b8" font-size="10.5" font-weight="700" text-anchor="end" xml:space="preserve">878</text>
 <text x="56" y="406" fill="#f8fafc" font-size="11.5" font-weight="700" text-anchor="start" xml:space="preserve">Swift</text>
 <rect x="188" y="406" width="235" height="13" rx="6.5" fill="#08111f"/>
 <rect x="188" y="406" width="5.4" height="13" rx="6.5" fill="#f9a8d4"/>
