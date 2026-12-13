@@ -1,15 +1,6 @@
 {
   "days": [
     {
-      "date": "2025-11-08",
-      "repos_checked": 35,
-      "commits": 26,
-      "lines_added": 6,
-      "lines_deleted": 4,
-      "net_lines": 2,
-      "active_repos": 2
-    },
-    {
       "date": "2025-11-09",
       "repos_checked": 35,
       "commits": 28,
@@ -3599,6 +3590,15 @@
       "lines_deleted": 0,
       "net_lines": 0,
       "active_repos": 0
+    },
+    {
+      "date": "2026-12-13",
+      "repos_checked": 52,
+      "commits": 8,
+      "lines_added": 2849,
+      "lines_deleted": 109,
+      "net_lines": 2740,
+      "active_repos": 4
     }
   ]
 }
